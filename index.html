@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Echo Locations</title>
+    <meta
+      name="description"
+      content="Echo Locations is an editorial archive of real-world places gathered to inspire writers, game creators, filmmakers, and curious readers."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Condensed:wght@400;500;600&family=Prata&family=Spectral:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-page="home">
+    <div class="site-frame">
+      <header class="site-header">
+        <a class="brand" href="index.html">
+          <span class="brand-mark">EL</span>
+          <span class="brand-copy">
+            <strong>Echo Locations</strong>
+            <small>Field journal for atmospheres, ruins, coastlines, and story settings</small>
+          </span>
+        </a>
+        <nav class="site-nav" aria-label="Primary">
+          <a href="index.html" aria-current="page">Home</a>
+          <a href="archive.html">Archive</a>
+          <a href="signup.html">Sign Up</a>
+        </nav>
+      </header>
+
+      <main class="page-shell">
+        <section class="hero-shell reveal">
+          <div class="hero-copy">
+            <h1>Real places with enough charge to become worlds.</h1>
+            <p class="lede">
+              Echo Locations is a curated archive of striking locations found
+              across the world and rewritten as creative fuel for novels, games,
+              films, and anyone trying to get unstuck.
+            </p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="archive.html">Enter the Archive</a>
+              <a class="button button-secondary" href="signup.html">Sign In to Comment</a>
+            </div>
+          </div>
+          <aside class="hero-aside">
+            <div class="hero-aside-card">
+              <p class="section-label">Archive Promise</p>
+              <h2>No dry encyclopedia voice.</h2>
+              <p>
+                Every entry is built to inform, but also to suggest mood, conflict,
+                architecture, and the emotional logic of a setting.
+              </p>
+            </div>
+            <div class="hero-meter">
+              <span>Research</span>
+              <span>Atmosphere</span>
+              <span>Creative Usefulness</span>
+            </div>
+          </aside>
+        </section>
+
+        <section class="overview-grid reveal">
+          <article class="info-block">
+            <p class="section-label">For Creators</p>
+            <h2>When a setting is missing, start with a place that already feels inhabited.</h2>
+            <p>
+              Echo Locations is for writers, worldbuilders, directors, designers,
+              and curious readers who want more than facts. The archive is meant
+              to help a place click in the imagination.
+            </p>
+          </article>
+          <article class="info-block accent-block">
+            <p class="section-label">Why It Sticks</p>
+            <ul class="detail-list">
+              <li>Editorial presentation instead of generic blog layouts</li>
+              <li>Entries chosen for mood, structure, and story potential</li>
+              <li>Reader comments that can correct, deepen, or reinterpret</li>
+            </ul>
+          </article>
+        </section>
+
+        <section class="feature-section reveal">
+          <div class="section-header">
+            <div>
+              <p class="section-label">Featured Coordinates</p>
+              <h2>Start with a few places that already feel half-fictional.</h2>
+            </div>
+            <a class="section-link" href="archive.html">View all entries</a>
+          </div>
+          <div class="featured-grid" id="featured-posts"></div>
+        </section>
+
+        <section class="manifesto reveal">
+          <div class="manifesto-copy">
+            <p class="section-label">Editorial Method</p>
+            <h2>Each location is treated like a scene study.</h2>
+            <p>
+              The archive is not trying to be exhaustive. It is trying to be memorable.
+              That means visual framing, clear writing, and enough openness for readers
+              to argue, correct, or turn a location into something unexpected.
+            </p>
+          </div>
+          <blockquote class="manifesto-quote">
+            “A good setting should feel like it was there before the story arrived.”
+          </blockquote>
+        </section>
+      </main>
+    </div>
+
+    <script src="posts.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>

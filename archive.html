@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Archive | Echo Locations</title>
+    <meta
+      name="description"
+      content="Browse the full Echo Locations archive of real-world places collected for atmosphere, worldbuilding, and creative inspiration."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Condensed:wght@400;500;600&family=Prata&family=Spectral:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-page="archive">
+    <div class="site-frame">
+      <header class="site-header">
+        <a class="brand" href="index.html">
+          <span class="brand-mark">EL</span>
+          <span class="brand-copy">
+            <strong>Echo Locations</strong>
+            <small>Field journal for atmospheres, ruins, coastlines, and story settings</small>
+          </span>
+        </a>
+        <nav class="site-nav" aria-label="Primary">
+          <a href="index.html">Home</a>
+          <a href="archive.html" aria-current="page">Archive</a>
+          <a href="signup.html">Sign Up</a>
+        </nav>
+      </header>
+
+      <main class="page-shell">
+        <section class="archive-intro reveal">
+          <div>
+            <p class="eyebrow">The Full Ledger</p>
+            <h1>Browse the archive by mood, landscape, and story potential.</h1>
+          </div>
+          <p class="lede">
+            Every entry is treated as a location study: part research note, part
+            atmospheric prompt, part invitation to imagine what kind of story
+            belongs there.
+          </p>
+        </section>
+
+        <section class="archive-toolbar reveal">
+          <div>
+            <p class="section-label">Search the ledger</p>
+            <h2>Filter by feeling, place type, or setting clue.</h2>
+          </div>
+          <label class="search-field">
+            <span>Search entries</span>
+            <input
+              id="archive-search"
+              type="search"
+              placeholder="Try cliff, island, desert, abandoned..."
+            />
+          </label>
+        </section>
+
+        <section class="archive-grid reveal" id="archive-grid"></section>
+      </main>
+    </div>
+
+    <script src="posts.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>

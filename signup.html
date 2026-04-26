@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sign Up | Echo Locations</title>
+    <meta
+      name="description"
+      content="Sign in to Echo Locations to leave comments, corrections, and thoughtful additions to the archive."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Condensed:wght@400;500;600&family=Prata&family=Spectral:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-page="signup">
+    <div class="site-frame">
+      <header class="site-header">
+        <a class="brand" href="index.html">
+          <span class="brand-mark">EL</span>
+          <span class="brand-copy">
+            <strong>Echo Locations</strong>
+            <small>Field journal for atmospheres, ruins, coastlines, and story settings</small>
+          </span>
+        </a>
+        <nav class="site-nav" aria-label="Primary">
+          <a href="index.html">Home</a>
+          <a href="archive.html">Archive</a>
+          <a href="signup.html" aria-current="page">Sign Up</a>
+        </nav>
+      </header>
+
+      <main class="page-shell signup-shell">
+        <section class="signup-copy reveal">
+          <p class="eyebrow">Participation</p>
+          <h1>Sign in if you want to argue with the archive.</h1>
+          <p class="lede">
+            Echo Locations works best when readers can correct a detail, add a
+            better comparison, or point out what kind of story a place seems to
+            invite.
+          </p>
+          <div class="signup-notes">
+            <div>
+              <p class="section-label">Live intent</p>
+              <p>Eventually this should become Google sign-in for commenting.</p>
+            </div>
+            <div>
+              <p class="section-label">Prototype mode</p>
+              <p>The current version uses local demo auth so the interaction flow can be designed first.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="signup-panel reveal">
+          <div id="auth-status" class="auth-status"></div>
+          <form id="demo-signup-form" class="signup-form">
+            <label>
+              <span>Display name</span>
+              <input id="display-name" name="displayName" type="text" required />
+            </label>
+            <label>
+              <span>Email</span>
+              <input id="email" name="email" type="email" required />
+            </label>
+            <button class="button button-primary" type="submit">Enter the Archive</button>
+          </form>
+          <button class="button button-secondary" id="sign-out-button" type="button">
+            Sign Out
+          </button>
+          <p class="helper-text">
+            Use an email ending in <code>@echolocations.admin</code> to preview
+            admin moderation controls in the prototype.
+          </p>
+        </section>
+      </main>
+    </div>
+
+    <script src="posts.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
